@@ -11,8 +11,6 @@
 ## Summary
 One continuously corrected robot pose from odometry, gyro, AprilTags and LiDAR.
 
-Earlier, more detailed 2026-era plan (C++, roboRIO; needs updating for 2027): [Project-QuIST `rosemary` plan.md](https://github.com/MiamiBeachBots/Project-QuIST/blob/rosemary/plan.md)
-
 ## Scope
 - Pose estimator with odometry, gyro and Ophelia measurements
 - LiDAR input if the robot has one

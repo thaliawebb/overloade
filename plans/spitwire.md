@@ -17,7 +17,7 @@ Match logging for every project: structured logs on the robot, collected after m
 - Post-match collection and replay
 - Keeps driving data private: logs never go into public repos
 
-**Not in scope:** Camera frame capture for training (the old QuIST spitwire plan; belongs with Roxane)
+**Not in scope:** Camera frame capture for training (Roxane)
 
 ## Phases
 ### Format
@@ -31,9 +31,6 @@ Match logging for every project: structured logs on the robot, collected after m
 
 ## Done when
 A Redwall match produces a complete log that replays correctly.
-
-## Open questions for Kickoff
-- The old QuIST spitwire plan was frame capture; confirm it moves to Roxane.
 
 
 ## Review (by reviewer agents)

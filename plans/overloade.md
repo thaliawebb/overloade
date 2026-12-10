@@ -33,7 +33,7 @@ Decides what the robot should do next in a match: which task, which path, when t
 In Redwall full-match sims it picks legal, sensible actions and every choice is logged with a reason.
 
 ## Open questions for Kickoff
-- How much autonomy in TELEOP vs AUTO? (G402: no driver input in AUTO)
+- Where Overloade ends and Blindsight begins: Overloade decides strategy for a human-driven or assisted robot; Blindsight runs the whole match on its own using Overloade.
 
 
 ## Review (by reviewer agents)
