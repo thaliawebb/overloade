@@ -11,4 +11,4 @@ Match planning and strategy: the strategy brain.
 | Rosemary: sensor fusion | Not started | Opus |
 | Spitwire: logging | Not started | Opus |
 
-Code in this repo must follow FRC R303: it stays public so it can be used after Kickoff.
+See [RULES.md](RULES.md) for the FRC rules this code must follow. License: GPL-3.0.
