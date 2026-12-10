@@ -12,3 +12,9 @@ Match planning and strategy: the strategy brain.
 | Spitwire: logging | Not started | Opus |
 
 See [RULES.md](RULES.md) for the FRC rules this code must follow. License: GPL-3.0.
+
+## Plans
+- [Ophelia: AprilTags](plans/ophelia.md)
+- [Overloade: the strategy brain](plans/overloade.md)
+- [Rosemary: sensor fusion](plans/rosemary.md)
+- [Spitwire: logging](plans/spitwire.md)
